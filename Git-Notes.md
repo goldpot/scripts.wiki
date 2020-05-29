@@ -17,7 +17,7 @@
 
 6. .ssh ls --> list all files in .ssh directory to check if you have the two keys
   id_rsa      id_rsa.pub  known_hosts
-7. now open the public lic id_rsa.pub by cat id_rsa.pub --> copy the contents and paste it onto your github account settings ( new public key there)
+7. now open the public key id_rsa.pub by cat id_rsa.pub --> copy the contents and paste it onto your github account settings ( new public key there)
 8. This step will authenticate your github account 
 9. now in the ssh directory do a -- this will test the SSH key setup
    -> .ssh ssh -T git@github.com 
@@ -27,6 +27,15 @@ Hi awesome! YO've successfully authenticated , but github does not provide shell
     cloning into react_python
 12. my_project cd react_python
  Once you have cloned now lets try to add a readme.md file 
-13. react_python git:(master) git
+13. react_python git:(master) touch readme.md
+14. This will open up a readme.md file in nano editor( my set up) 
+15. type out what you intend for the project to do.
+16 ctrl o + enter in nano editor to save the file
+17. now do a git add readme.md
+18. this will add the file into the staging area of the repository
+19. now let's add a commit with an initial comment - git commit -m "feat:first commit"
+20. do a git status to ensure you see "working tree clean " message
+21. git push --> this will push your local repo changes to remote repo
+
      
    
