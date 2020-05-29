@@ -19,7 +19,7 @@
   id_rsa      id_rsa.pub  known_hosts
 7. now open the public lic id_rsa.pub by cat id_rsa.pub --> copy the contents and paste it onto your github account settings ( new public key there)
 8. This step will authenticate your github account 
-9. now in the ssh directory do a 
+9. now in the ssh directory do a -- this will test the SSH key setup
    -> .ssh ssh -T git@github.com 
 Hi awesome! YO've successfully authenticated , but github does not provide shell access
 10. Now clone your github repo ( which you have previoucle created in your github account) 
